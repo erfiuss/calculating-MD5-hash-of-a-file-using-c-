@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.10)
+project (MD5Calculator)
+set (CMAKE_CXX_STANDARD 17)
+add_executable(md5_calc main.cpp)
+find_package(OpenSSL REQUIRED)
+target_link_libraries(md5_calc OpenSSL::Crypto)
